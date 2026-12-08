@@ -81,13 +81,18 @@ var FG_EVENTS = [
   { kind: 'once', year: 2026, month: 10, date: 13, title: 'Pop-Up Market', place: "Mimi 2 Beauty Supply, 925 15th St. E, Bradenton", note: 'Two hour pop-up food distribution', gold: true },
   { kind: 'once', year: 2026, month: 10, date: 20, title: 'Pop-Up Market', place: 'Ellenton', note: 'Two hour pop-up food distribution', gold: true },
   { kind: 'once', year: 2026, month: 10, date: 27, title: 'Pop-Up Market', place: 'Rolling Green Apartments, 2596 Twin Drive, Sarasota', note: 'Two hour pop-up food distribution', gold: true },
-  { kind: 'once', year: 2026, month: 11, date: 4, title: 'Pop-Up Market', place: '4215 Hwy 301, Ellenton', note: 'Two hour pop-up food distribution', gold: true },
-  { kind: 'once', year: 2026, month: 11, date: 11, title: 'Pop-Up Market', place: '925 15th Street E, Bradenton', note: 'Two hour pop-up food distribution', gold: true },
-  { kind: 'once', year: 2026, month: 11, date: 18, title: 'Pop-Up Market', place: '4215 Hwy 301, Ellenton', note: 'Two hour pop-up food distribution', gold: true },
+  { kind: 'once', year: 2026, month: 11, date: 4, title: 'Pop-Up Market', place: '925 15th Street E, Bradenton', note: 'Two hour pop-up food distribution', gold: true },
+  { kind: 'once', year: 2026, month: 11, date: 11, title: 'Pop-Up Market', place: '4215 Hwy 301, Ellenton', note: 'Two hour pop-up food distribution', gold: true },
+  { kind: 'once', year: 2026, month: 11, date: 18, title: 'Pop-Up Market', place: 'Location coming soon', note: 'Two hour pop-up food distribution', gold: true },
+  { kind: 'once', year: 2027, month: 0, date: 1, title: 'Pop-Up Market', place: '4215 US Hwy 301, Ellenton', note: 'Two hour pop-up food distribution', gold: true },
+  { kind: 'once', year: 2027, month: 0, date: 8, title: 'Pop-Up Market', place: '925 15th Street E, Bradenton', note: 'Two hour pop-up food distribution', gold: true },
+  { kind: 'once', year: 2027, month: 0, date: 15, title: 'Pop-Up Market', place: 'Rolling Green Apartments, 2596 Twin Drive, Sarasota', note: 'Two hour pop-up food distribution', gold: true },
+  { kind: 'once', year: 2027, month: 0, date: 22, title: 'Pop-Up Market', place: 'Location coming soon', note: 'Two hour pop-up food distribution', gold: true },
+  { kind: 'once', year: 2027, month: 0, date: 29, title: 'Pop-Up Market', place: 'Location coming soon', note: 'Two hour pop-up food distribution', gold: true },
   { kind: 'once', year: 2026, month: 10, date: 7, title: 'Stand Down for Veterans', place: 'Manatee County Fairgrounds, 1303 17th Street W, Palmetto', note: '8:00 am to 12:00 noon. Supporting our veterans and their families', gold: true },
   { kind: 'once', year: 2026, month: 10, date: 19, title: "Water's Edge Visit", place: "Water's Edge Assisted Living & Memory Care, 2015 32nd Ave W, Bradenton", note: '11:00 am. Visiting with Ivory during their Farmers Market', gold: true },
   { kind: 'once', year: 2026, month: 10, date: 22, title: 'Arcadia Outreach + Turkeys', place: '414 S. Brevard Ave, Arcadia', note: 'Lunch 12:30 to 2:30 pm. Every family goes home with a Thanksgiving turkey', gold: true },
-  { kind: 'once', year: 2026, month: 11, date: 12, title: 'Arcadia Christmas', place: '414 S. Brevard Ave, Arcadia', note: 'Christmas party and gift giveaway', gold: true }
+  { kind: 'once', year: 2026, month: 11, date: 12, title: 'Arcadia Christmas', place: '414 S. Brevard Ave, Arcadia', note: '12:00 noon to 2:00 pm. Santa and Mrs. Claus, hot dogs and chips for lunch', gold: true }
 ];
 
 function nthWeekday(year, month, day, n) {
