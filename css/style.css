@@ -43,6 +43,8 @@ img{max-width:100%;display:block}
   font-weight:700;font-size:15px;letter-spacing:.8px;text-transform:uppercase;cursor:pointer;border:2px solid transparent;transition:.2s}
 .btn-red{background:var(--red);color:#fff}
 .btn-red:hover{background:var(--red-dk);color:#fff}
+.btn-paypal{background:#ffc439;color:#003087}
+.btn-paypal:hover{background:#f2b81f;color:#003087}
 .btn-line{background:#fff;border-color:var(--ink);color:var(--ink)}
 .btn-line:hover{background:var(--ink);color:#fff}
 .btn-line-light{background:transparent;border-color:rgba(255,255,255,.8);color:#fff}
